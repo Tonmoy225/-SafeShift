@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#f4f6f8;color:#17212b}
+main{max-width:720px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;align-items:center}h1{margin:0;color:#0f5e63}
+.card{background:#fff;border:1px solid #d9e0e6;border-radius:10px;padding:16px;margin:12px 0}
+label{display:block;margin:10px 0;font-weight:600}input,select,textarea{display:block;width:100%;margin-top:4px;padding:9px;border:1px solid #b8c2cc;border-radius:6px;font:inherit}
+button{background:#0f5e63;color:#fff;border:0;border-radius:6px;padding:10px 16px;font:inherit;cursor:pointer}
+.badge{font-size:12px;padding:3px 8px;border-radius:20px;background:#fdecc8}.badge.assigned{background:#d3f0dc}.error{color:#a4161a;background:#fde8e8;padding:10px;border-radius:6px}
