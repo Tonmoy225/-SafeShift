@@ -8,6 +8,7 @@ export default async function AppLayout({ children }: { children: ReactNode }) {
   const links: [string, string][] = [["/dashboard", "Dashboard"], ["/hazards", "Hazards"], ["/permits", "Work permits"]];
   if (user.role !== "employee") links.push(["/inspections", "Inspections"]);
   links.push(["/training", "Training"]);
+  if (user.role !== "employee") links.push(["/reports", "Reports"]);
   return (
     <div className="shell">
       <aside>
